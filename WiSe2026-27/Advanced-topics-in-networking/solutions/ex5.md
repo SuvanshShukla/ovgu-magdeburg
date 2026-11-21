@@ -18,7 +18,13 @@ forward/backward while streaming video
 2. Handle bandwidth issues: having a buffer when users don't have sufficient
 bandwidth helps maintain smooth playback.
 
+### Q 1.2
+
+If a buffer is too small the user may face the following issues during playback:
+
 1. Skip frames: due to bandwidth issues, where one client has more/less
  bandwidth frames may be skipped in transmission.
-2. Reduced video resolution: to prevent resolution drops when streaming video
-may be preferred to stop and buffer the video to maintain resolution.
+2. Reduced video resolution: the buffer may simply not store enough pixels to
+support high video quality
+3. Pausing: if the buffer is too small the playback may constantly catch up to
+the buffer and pause out of nowhere.
