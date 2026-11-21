@@ -9,7 +9,7 @@ Matriculation No: 256245
 
 ## Q 1 Video Streaming
 
-### Q1.1
+### Q 1.1
 
 A buffer is required in video streaming because of the following reasons:
 
