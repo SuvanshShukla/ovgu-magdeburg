@@ -28,3 +28,15 @@ If a buffer is too small the user may face the following issues during playback:
 support high video quality
 3. Pausing: if the buffer is too small the playback may constantly catch up to
 the buffer and pause out of nowhere.
+### Q 1.4
+
+Among the two approaches of single and multi-tree streaming, single-tree streaming
+would be better suited for a scenario with very heterogeneous clients, due to the
+following reasons:
+
+1. The single-tree streaming architecture supports a very unfair split of resources
+this means having only a few nodes upload constantly with most just downloading would
+actually work in support of the design.
+2. Due to the mono-directional nature of data flow in this architecture, the nodes
+with less upload bandwidth could be kept further from the root anyway thus not disturbing
+stability.
