@@ -28,6 +28,27 @@ If a buffer is too small the user may face the following issues during playback:
 support high video quality
 3. Pausing: if the buffer is too small the playback may constantly catch up to
 the buffer and pause out of nowhere.
+
+### Q 1.3
+
+The following are some alternatives to multicast:
+
+1. IP Unicast:
+
+    - Point-to-point communication
+    - Not as efficient, as there would be high bandwidth requirements
+
+2. IP Broadcast:
+
+    - Point-to-multipoint transmission
+    - Basically flood the network with data, one sender multiple receivers
+    - Most efficient in the case of 1 sender & multiple receivers
+
+3. IP Multicast:
+
+    - Multipoint-to-multipoint transmission
+    - Efficient for managed networks
+
 ### Q 1.4
 
 Among the two approaches of single and multi-tree streaming, single-tree streaming
