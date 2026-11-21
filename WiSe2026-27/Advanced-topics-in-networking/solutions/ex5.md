@@ -61,3 +61,13 @@ actually work in support of the design.
 2. Due to the mono-directional nature of data flow in this architecture, the nodes
 with less upload bandwidth could be kept further from the root anyway thus not disturbing
 stability.
+
+### Q 1.5
+
+If the number of clubs is configured to be higher than the number of clients in the system
+in BitTorrent Live overlay, the following could happen:
+
+1. A new peer may end up joining a group which is empty
+2. There may be data scarcity or missing data issues in the network as each club should technically
+carry different chunks.
+3. Content distribution may fail as some club members may not be properly connected to other club members
