@@ -96,3 +96,10 @@ The required elements that have to be requested by P1 from P5 are:
 
 Total bandwidth required for streaming these to P1: 2 + 1 + 4 + 2 = 9kbps
 
+### Q2.3
+
+Given that the available bandwidth of P1 changes to 25kbps, nothing would change.
+This is because the maximum SVC quality P1 can achieve remains the same, i.e. "SD Q1 15Hz".
+Because, the maximum SVC quality remains the same, the consumed bandwidth is also the same,
+i.e. 9Kbps. Hence P1 would continue to receive the same SVC quality even if its bandwidth
+changes.
