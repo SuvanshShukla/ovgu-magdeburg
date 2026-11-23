@@ -60,3 +60,6 @@ This is how Communication is initiated for BitTorrent Protocol:
 
 After the unchoke, request and response starts
 
+
+For Q6 the correct Length of the block (not message) is only present in the first packet of the message.
+For Q8: it's used for exchanging the port for the peers, and to open the local firewall for receiving the packets from the other peer
