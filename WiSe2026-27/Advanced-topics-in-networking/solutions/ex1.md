@@ -1,5 +1,10 @@
 # ATN Exercise 1
 
+Author: Suvansh Shukla
+Matriculation No: 256245
+
+---
+
 ## 1 P2P Architectures and Classifications
 
 ### 1 Question 1
@@ -107,7 +112,7 @@ Since, no duplicate nodes would be traversed that means the no. of available nod
 every transfer. This means the message can potentially travel across n! (n factorial) nodes. However,
 depending on the available time-to-live of the message this may be longer or shorter.
 
-Therefore the formula should be f(n,t) = n!/t
+Therefore the formula should be $f(n,t) = n!/t$
 
 For t = 8 and n = 5, the value would be = 120/8 = 15
 
@@ -122,3 +127,26 @@ never surpass, we will add and subtract the minimum, i.e. x and maximum, i.e. y.
 So the new equation will be: g(n, x, y, t) = (y! - n! + x!)/t
 
 So for reachable users between 6 & 8 with neighbours being 6 will be: (8! - 6! + 6!)1 = 40320
+
+---
+
+## Solution discussions
+
+1. you can view this in a legal perspective, as you can sue a central authority that can
+be held liable.
+
+Q 2. (4) A Client/Server system scales better with the number of users than a P2P system. -- FALSE
+-> this is because P2P has inherent scalability instead of in client-server because you'd need add
+servers as well.
+
+1.3 data is transferred between peers in P2P, but between client & server in the other one.
+
+1.4 
+
+3.1 Why aren't direct responses a good idea because directly responding via IP may lose anonymity.
+
+3.3 all of my points can be summarized as a diameter metric (max distance between peers)
+
+3.4 should have been GnodeID and functionID in every message, these are the mechanisms, not PING
+and PONG, because they are message types
+

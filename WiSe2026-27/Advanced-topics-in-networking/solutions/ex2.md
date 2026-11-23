@@ -61,6 +61,11 @@ structured ones are:
 1. The possibility of getting O(1) time in search
 2. Fuzzy queries are supported
 
+Structured DHT based nets have:
+
+- better scalability
+- less network traffic
+
 ## Q 2.5
 
 Lookup operations in DHT have a comp of O(log(n)) because not every
@@ -82,11 +87,17 @@ they cover exponentially increasing distances.
 To reduce the complexity down to O(1) you would need a central index to
 keep track of which nodes carry which keys.
 
+Better to store all info of all nodes in every node. This keeps the network
+distributed while bringing the complexity down to O(1).
+
 ## Q 2.8
 
 An identifier such as `NodeID` may be created in a structured overlay network
 by including the location of data in intermediate systems in the same address
 space.
+
+`NodeID` should be created deterministically and randomly, this could be done
+via a hash function. _chord_ hashes public IPs of peers.
 
 Arbitrary `NodeID` creation would require requests to flood the network to
 reach the relevant node. This would create a vulnerability to allow malicious
@@ -132,6 +143,9 @@ This is also technically possible to achieve in an unstructured P2P system, but 
 requires storing the information of every node in every other node, basically every
 system would have to know what every other system has stored.
 
+The better way to do this is by flooding, so send every node a "word" and every node would
+respond with all matches.
+
 ## Q 3.1
 
 For a GUID range of 0-99, a total of 10 fingers would be needed, as we would only
@@ -150,6 +164,7 @@ The equation: `successor(n + 2^(i-1))` provides the location of the i-th finger.
 | 7 | 46    | 67        |
 
 The responsibility area of node 82 is everything from 72 to 82.
+The 72nd node would be excluded.
 
 ## Q 3.2
 
@@ -173,6 +188,9 @@ In order, for _chord_ to handle a departure of a node, it needs to do the follow
 If a calculation scheme using the power of 3 were to be considered in place of 2
 it would reduce the number of finger tables required, as well as fewer worst-case
 scenario hops.
+
+We would actually need more hops in the worst-case, otherwise just similar to
+power of 2 case.
 
 ---
 
