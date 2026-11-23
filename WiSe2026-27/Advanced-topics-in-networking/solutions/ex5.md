@@ -90,8 +90,8 @@ However, keeping our order of preference in mind, we see that P5's "SD Q1 15Hz" 
 
 The required elements that have to be requested by P1 from P5 are:
 - SD Q0 15Hz (2)
-- CIF Q0 15Hz (1)
-- SD Q1 15Hz (4)
+- CIF Q0 15Hz (1) from peer 3
+- SD Q1 15Hz (4) from peer 3
 - CIF Q1 15Hz (2)
 
 Total bandwidth required for streaming these to P1: 2 + 1 + 4 + 2 = 9kbps
