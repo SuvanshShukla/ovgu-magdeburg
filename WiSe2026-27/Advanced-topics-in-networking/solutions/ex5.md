@@ -71,3 +71,18 @@ in BitTorrent Live overlay, the following could happen:
 2. There may be data scarcity or missing data issues in the network as each club should technically
 carry different chunks.
 3. Content distribution may fail as some club members may not be properly connected to other club members
+
+## Q 2 Scalable Video Coding (SVC)
+
+### Q 2.1
+
+Since in the question it is given that in conflict P1 prefers high spatial resolution over others.
+In this order: Spatial > Quality > Temporal, P1 would want SVC from HD. Since HD can only be received
+from P2, but we see that calculating the required bandwidth (including dependency layers) is greater
+than the available bandwidth for P2. This means we must select the next best Spatial resolution, i.e. SD.
+SD is available from P5 & P6. Calculating the max SVC that can be supported under bandwidth constraints we
+see that P5's "SD Q1 15Hz" and P6's "SD Q0 30Hz" would be likely candidates.
+
+However, keeping our order of preference in mind, we see that P5's "SD Q1 15Hz" is preferred over P6's
+"SD Q0 30Hz" as Q1 > Q2.
+
