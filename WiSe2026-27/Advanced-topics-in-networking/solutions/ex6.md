@@ -12,8 +12,10 @@ Matriculation No: 256245
 ### 1.1
 
 1. On join
-2. On handshake | Calculates the set of rarest pieces in the neighborhood and downloads the rarest pieces.
-3. Download is almost complete, it's harder to get new pieces so you start to contact everyone
+2. On handshake | Calculates the set of rarest pieces in the neighborhood and
+   downloads the rarest pieces.
+3. Download is almost complete, it's harder to get new pieces so you start to
+   contact everyone
 
 ### 1.2
 
@@ -47,8 +49,8 @@ $E[total\ requests]=7+3.5+2.333+1.75+1.75+1.4+1.167+1=\frac{363}{20}=18.15$
 
 ### 2.a
 
-Signaling is used for discovery when devices on different networks try to locate one another. The set-up messages
-used to negotiate media format is done via Signaling.
+Signaling is used for discovery when devices on different networks try to locate
+one another. The set-up messages used to negotiate media format is done via Signaling.
 
 WebRTC or Signaling is typically implemented with the help of a go-between. This
 is usually a web server (application) that connects two browsers. Sometimes the
