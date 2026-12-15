@@ -94,13 +94,13 @@ receiver the encoded format of the data.
 Retransmission involves resending packets when loss is detected. This avoids overhead
 when sending, but adds delay (round-trip, due to an extra back & forth). Forward
 Error Correction involves sending redundant packets beforehand. This avoids the
-rountrip delay but adds extra packets which may lead to congestion.
+roundtrip delay but adds extra packets which may lead to congestion.
 
 ### 2.d
 
 In WebRTC, group calls use a mesh like architecture. This means that every participant
 sends data to every other participant. This makes connections grow very quickly,
-each device must hande many streams simultaneously. This increases congestion,
+each device must hand many streams simultaneously. This increases congestion,
 overloads CPU resources and reduce reliability.
 
 These issues may be addressed by having participants receive and forward each other's
