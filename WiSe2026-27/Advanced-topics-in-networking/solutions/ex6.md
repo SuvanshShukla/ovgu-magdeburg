@@ -198,6 +198,12 @@ incoming connections, avoiding manual port forwarding
 | 4    | S    | B  | Respond with A's public endpoint |
 | 5    | A    | B  | Direct Peer-to-Peer connection established |
 
+### 3.f
+
+STUN hole-punching can fail when using Symmetric NATs, which assign
+different external ports for each destination, making it hard to
+establish a direct connection. If STUN fails we can use a TURN to
+act as a relay.
 
 ---
 
