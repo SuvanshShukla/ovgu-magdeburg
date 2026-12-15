@@ -130,6 +130,22 @@ in the same way by reducing delay and improving speed. This may also have the ad
 benefit of security as data isn't sent to other countries or remote third party
 servers.
 
+## 3. NAT Traversal
+
+### 3.a
+
+ICE or interactive connectivity establishment is a way for two devices to establish
+a direct connection across NATs and firewalls by gathering possible network paths
+and testing them to find one that works.
+
+STUN is a protocol where two devices send packets to a server to learn the public
+IP addresses of each other. This is usually done when both devices are behind NATs.
+A STUN server is usually a separately managed third-party entity.
+
+TURN protocol the server acts as a relay meaning both devices only send data and
+never actually receive it. Thus all the communication goes over this server, which
+may become a bottleneck.
+
 ---
 
 [mdn-ice]: https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E
