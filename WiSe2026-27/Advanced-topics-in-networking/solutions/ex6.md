@@ -146,8 +146,29 @@ TURN protocol the server acts as a relay meaning both devices only send data and
 never actually receive it. Thus all the communication goes over this server, which
 may become a bottleneck.
 
+### 3.b
+
+According to [cisco][nat-variations]:
+
+The four treatments observed in implementations are:
+
+- Full Cone: A full cone NAT is one where all requests from the same internal
+  IP address and port are mapped to the same external IP address and port.
+  Furthermore, any external host can send a packet to the internal host, by
+  sending a packet to the mapped external address.
+- Symmetric: A symmetric NAT is one where all requests from the same internal
+  IP address and port, to a specific destination IP address and port, are
+  mapped to the same external IP address and port. If the same host sends a
+  packet with the same source address and port, but to a different
+  destination, a different mapping is used. Furthermore, only the external
+  host that receives a packet can send a UDP packet back to the internal host.
+
+With symmetric NATs STUN doesn't work, so media peer-to-peer is not possible.
+The challenge in this case is finding a fallback mechanism.
+
 ---
 
 [mdn-ice]: https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E
 [mdn-ice-candidates]: https://developer.mozilla.org/en-US/docs/Web/API/RTCIceCandidate#:~:text=An%20ICE,connection,-%2E
 [mdn-rtp]: https://developer.mozilla.org/en-US/docs/Glossary/RTP#:~:text=The,SDP%2E
+[nat-variations]: https://community.cisco.com/t5/collaboration-knowledge-base/demystifying-nat-traversal-with-stun-turn-and-ice/ta-p/4766853#:~:text=Section%205%C2%A0%3A%20NAT%20Variations
