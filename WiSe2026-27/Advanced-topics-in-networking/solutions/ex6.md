@@ -38,7 +38,8 @@ $E[total\ requests] = \sum\limits^{n-1}_{m=0}\frac{n}{n-m}$
 Taking out "n" it becomes a harmonic equation:
 
 $$
-E[total\ requests]=n\left(\frac{1}{n} + \frac{1}{n-1} + \frac{1}{n-2} + ... + \frac{1}{2} + \frac{1}{1}\right) = n\sum\limits_{k=1}^{n}\frac{1}{k}=nH_n
+E[total\ requests]=n\left(\frac{1}{n} + \frac{1}{n-1} + \frac{1}{n-2} + ...
++ \frac{1}{2} + \frac{1}{1}\right) = n\sum\limits_{k=1}^{n}\frac{1}{k}=nH_n
 $$
 
 Plugging in n=7 and solving, it results in:
