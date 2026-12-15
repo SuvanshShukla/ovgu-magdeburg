@@ -57,4 +57,12 @@ then connect their clients.
 ### 2.b
 
 According to [Mozilla](https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E) ICE is:
-https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E
+
+ICE (Interactive Connectivity Establishment) is a framework used by WebRTC (among other technologies) for connecting two peers, regardless of network topology (usually for audio and video chat).
+
+ICE Candidates are, according to [Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/RTCIceCandidate#:~:text=An%20ICE,connection,-%2E): 
+
+An ICE candidate describes the protocols and routing needed for WebRTC to be able to communicate with a remote device. When starting a WebRTC peer connection, typically a number of candidates are proposed by each end of the connection, until they mutually agree upon one which describes the connection they decide will be best. WebRTC then uses that candidate's details to initiate the connection.)
+
+### 2.c
+
