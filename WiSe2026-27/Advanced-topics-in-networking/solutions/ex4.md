@@ -18,10 +18,10 @@ Solution file is: ![SVG diagram](./ex4-q1-kademlia-dht-solve.svg)
 | Action                                                                         | types        |
 |--------------------------------------------------------------------------------|--------------|
 |Reactively replicates popular content                                           |    Both      |
-|Reduces origin server costs                                                     |    Reverse   |
+|Reduces origin server costs                                                     |    Reverse   | -- should be both
 |Reduces client ISP costs                                                        |    Forward   |
 |Intelligent load balancing between origin servers                               |    Reverse   |
-|Offload form submissions (POSTs) and user auth                                  |    Reverse   |
+|Offload form submissions (POSTs) and user auth                                  |    Reverse   | -- offloading of user cred auth is not allowed so NONE, and this is more user/client side as no form acceptance or checking.
 |Content reassembly or transcoding on behalf of origin                           |    Both      |
 |Smaller round-trip times to clients                                             |    Both      |
 |Maintain persistent connections to avoid TCP setup delay (handshake, slow start)|    Both      |
@@ -48,6 +48,8 @@ Increasing the bandwidth of the Access-link can lead to the following disadvanta
 1. Requires upgrading network infrastructure
 2. Upgrades like this can be costly
 3. There may have been other ways to reduce traffic, like proxy caching popular content
+4. scaling limits
+5. Only a one-time thing, so you'll need to spend time/money again later.
 
 Net Util of LAN (after upgrade) = traffic rate / LAN bandwidth X 100
 
@@ -93,10 +95,12 @@ The following problems can be solved by CDNs:
 2. Reduce origin server load by caching content
 3. Improves availability allowing more nearby requests to be handled
 4. Provides protection against DDoS attacks
+5. Helps with reliability, in case the server goes down duplicates of data is still available
+6. Reduces load on the entire network, as it distributes or confines traffic to sub-regions
 
 CDNs use the following mechanisms to direct users to content:
 
-1. DNS based redirection to direct requests to nearest server
+1. DNS based redirection to direct requests to nearest server, sometimes it's to the server with lower load
 2. Anycast routing (BGP): multiple edge servers share IP, and routers forward traffic to server that can be reached with fewest hops
 3. Application-layer routing (URL re-write & HTTP redirects): send links to content instead of the entire content, reducing load
 
@@ -126,3 +130,5 @@ Answers
         Data length: 4
         Address: 104.86.63.51
 ```
+
+With a CDN in-place you never see the origin server. Even if the CDN goes to fetch content from the origin server.
