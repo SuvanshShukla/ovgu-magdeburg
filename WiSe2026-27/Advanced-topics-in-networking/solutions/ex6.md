@@ -120,6 +120,16 @@ differing by IP address seen by the site.
 Countermeasures to these issues can be done by limiting candidate exposures and
 by obfuscating local addresses.
 
+### 2.f
+
+New tech like 5G promises faster speeds, this may help reduce latency and improve
+real-time performance for different applications like video calls or live streaming.
+
+Edge computing may allow processing of data to happen closer to users thus helping
+in the same way by reducing delay and improving speed. This may also have the added
+benefit of security as data isn't sent to other countries or remote third party
+servers.
+
 ---
 
 [mdn-ice]: https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E
