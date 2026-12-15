@@ -166,9 +166,32 @@ The four treatments observed in implementations are:
 With symmetric NATs STUN doesn't work, so media peer-to-peer is not possible.
 The challenge in this case is finding a fallback mechanism.
 
+### 3.c
+
+Src: 198.51.100.84:32792
+Dst: 203.0.113.40:443
+
+Src: 203.0.113.40:32792
+Dst: 198.51.100.84:45647
+
+Src: 203.0.113.40:32792
+Dst: 198.51.100.84:45647
+
+### 3.d
+
+According to [TP-Link][upnp]:
+
+UPnP (Universal Plug and Play) lets devices automatically request open ports
+from your router, so they can access the Internet without any manual setup on
+your end.
+
+UPnP lets a peer-to-peer app ask your router to open the ports it needs for
+incoming connections, avoiding manual port forwarding
+
 ---
 
 [mdn-ice]: https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E
 [mdn-ice-candidates]: https://developer.mozilla.org/en-US/docs/Web/API/RTCIceCandidate#:~:text=An%20ICE,connection,-%2E
 [mdn-rtp]: https://developer.mozilla.org/en-US/docs/Glossary/RTP#:~:text=The,SDP%2E
 [nat-variations]: https://community.cisco.com/t5/collaboration-knowledge-base/demystifying-nat-traversal-with-stun-turn-and-ice/ta-p/4766853#:~:text=Section%205%C2%A0%3A%20NAT%20Variations
+[upnp]: https://www.tp-link.com/us/blog/2531/what-is-upnp-and-should-you-enable-it-on-your-router-/#:~:text=UPnP%20%28Universal%20Plug%20and%20Play%29%20lets%20devices%20automatically%20request%20open%20ports%20from%20your%20router%2C%20so%20they%20can%20access%20the%20Internet%20without%20any%20manual%20setup%20on%20your%20end
