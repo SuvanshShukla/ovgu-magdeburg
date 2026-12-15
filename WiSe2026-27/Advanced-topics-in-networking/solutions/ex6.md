@@ -73,6 +73,26 @@ will be best. WebRTC then uses that candidate's details to initiate the connecti
 
 ### 2.c
 
+According to [Mozzila][mdn-rtp]:
+
+The Real-time Transport Protocol (RTP) is a network protocol which described how
+to transmit various media (audio, video) from one endpoint to another in a
+real-time fashion. RTP is suitable for video-streaming application, telephony
+over IP like Skype and conference technologies.
+
+The secure version of RTP, SRTP, is used by WebRTC, and uses encryption and
+authentication to minimize the risk of denial-of-service attacks and security
+breaches.
+
+SRTP mitigates the impact of packet loss by including timestamps, sequence numbers
+and payload format. Timestamps help with managing synchronization, sequence numbers
+help with packet loss and reordering detection. While, payload format tells the
+receiver the encoded format of the data.
+
+Retransmission involves resending packets when loss is detected. This avoids overhead
+when sending, but adds delay (round-trip, due to an extra back & forth). Forward
+Error Correction involves sending redundant packets beforehand. This avoids the
+rountrip delay but adds extra packets which may lead to congestion.
 
 ---
 
