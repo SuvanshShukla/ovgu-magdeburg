@@ -96,6 +96,16 @@ when sending, but adds delay (round-trip, due to an extra back & forth). Forward
 Error Correction involves sending redundant packets beforehand. This avoids the
 rountrip delay but adds extra packets which may lead to congestion.
 
+### 2.d
+
+In WebRTC, group calls use a mesh like architecture. This means that every participant
+sends data to every other participant. This makes connections grow very quickly,
+each device must hande many streams simultaneously. This increases congestion,
+overloads CPU resources and reduce reliability.
+
+These issues may be addressed by having participants receive and forward each other's
+streams or by combining streams.
+
 ---
 
 [mdn-ice]: https://developer.mozilla.org/en-US/docs/Glossary/ICE#:~:text=ICE%20%28Interactive%20Connectivity%20Establishment%29%20is%20a%20framework%20used%20by%20WebRTC%20%28among%20other%20technologies%29%20for%20connecting%20two%20peers%2C%20regardless%20of%20network%20topology%20%28usually%20for%20audio%20and%20video%20chat%29%2E
