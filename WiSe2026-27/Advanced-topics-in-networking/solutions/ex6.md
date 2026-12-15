@@ -50,9 +50,10 @@ $E[total\ requests]=7+3.5+2.333+1.75+1.75+1.4+1.167+1=\frac{363}{20}=18.15$
 Signaling is used for discovery when devices on different networks try to locate one another. The set-up messages
 used to negotiate media format is done via Signaling.
 
-WebRTC or Signaling is typically implemented with the help of a go-between. This is usually a web server (application)
-that connects two browsers. Sometimes the web servers (applications) may be different and try to identify each other first,
-then connect their clients.
+WebRTC or Signaling is typically implemented with the help of a go-between. This
+is usually a web server (application) that connects two browsers. Sometimes the
+web servers (applications) may be different and try to identify each other
+first, then connect their clients.
 
 ### 2.b
 
