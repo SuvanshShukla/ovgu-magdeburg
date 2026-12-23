@@ -52,6 +52,14 @@ watch -n 2 "squeue -u \$USER"
 
 (Note the backslash `\$USER` so `watch` evaluates your username correctly on every refresh).
 
+## Watch or monitor your log file (as it is updating)
+
+Use the `tail` command + `head` command to follow a snippet of the file, like so:
+
+```bash
+tail -f "$(ls -t outputs/logs/* | head -n 1)"
+```
+
 ---
 
 ## Notes to other terminal/CLI tools
@@ -59,3 +67,4 @@ watch -n 2 "squeue -u \$USER"
 1. EZA, alternative to `ls` - [eza notes](./CLI-tools/eza-notes.md)
 2. yazi, CLI file manager - [yazi](./CLI-tools/yazi-install.md)
 3. psql, CLI postgres - [psql in the terminal](./CLI-tools/psql-commands.md)
+4. tail, to monitor a file - [tail](../../MISC/tail_follow_latest_output_file)
