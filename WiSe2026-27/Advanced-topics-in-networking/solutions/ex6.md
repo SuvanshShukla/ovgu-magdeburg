@@ -11,11 +11,11 @@ Matriculation No: 256245
 
 ### 1.1
 
-1. On join
+1. On join, when fewer than 4 pieces have been downloaded
 2. On handshake | Calculates the set of rarest pieces in the neighborhood and
    downloads the rarest pieces.
 3. Download is almost complete, it's harder to get new pieces so you start to
-   contact everyone
+   contact everyone. All peers are requested from all neighbours.
 
 ### 1.2
 
@@ -23,6 +23,8 @@ Matriculation No: 256245
 (2) Distributed copies: 0 (3 is missing from every peer)
 (3) Set of rarest pieces as seen by A: 1,2,4,5,6
 (4) Next piece to be scheduled by A: 4
+
+The 'X' marks which are present in the network and not what's missing!
 
 ### 1.3
 
@@ -146,6 +148,8 @@ TURN protocol the server acts as a relay meaning both devices only send data and
 never actually receive it. Thus all the communication goes over this server, which
 may become a bottleneck.
 
+TURN does send AND receive data! Peers don't only send to the TURN server.
+
 ### 3.b
 
 According to [cisco][nat-variations]:
@@ -171,11 +175,11 @@ The challenge in this case is finding a fallback mechanism.
 Src: 198.51.100.84:32792
 Dst: 203.0.113.40:443
 
-Src: 203.0.113.40:32792
-Dst: 198.51.100.84:45647
+Src: 203.0.113.40:443
+Dst: 198.51.100.84:32792
 
-Src: 203.0.113.40:32792
-Dst: 198.51.100.84:45647
+Src: 203.0.113.40:443
+Dst: 192.168.0.10:45647
 
 ### 3.d
 
