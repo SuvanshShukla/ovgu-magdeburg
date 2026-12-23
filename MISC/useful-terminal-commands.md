@@ -67,4 +67,4 @@ tail -f "$(ls -t outputs/logs/* | head -n 1)"
 1. EZA, alternative to `ls` - [eza notes](./CLI-tools/eza-notes.md)
 2. yazi, CLI file manager - [yazi](./CLI-tools/yazi-install.md)
 3. psql, CLI postgres - [psql in the terminal](./CLI-tools/psql-commands.md)
-4. tail, to monitor a file - [tail](../../MISC/tail_follow_latest_output_file)
+4. tail, to monitor a file - [tail](../MISC/tail_follow_latest_output_file.md)
