@@ -24,3 +24,6 @@ We use `-f` flag to follow the latest file.
 > and not the `tail` command leaving it running in the background as  
 > an orphaned process, which is bad.
 
+---
+
+Other Terminal Commands: [terminal commands](../MISC/useful-terminal-commands.md)
